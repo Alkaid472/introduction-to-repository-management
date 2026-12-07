@@ -33,3 +33,8 @@ def root():
 # Include routers
 app.include_router(routers.activities.router)
 app.include_router(routers.auth.router)
+
+@app.get("/health")
+async def health_check():
+    """Return API health status for the Mergington High School API."""
+    return {"status": "ok"}
