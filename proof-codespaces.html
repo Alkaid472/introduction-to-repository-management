@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>MLH GHW Proof - Code with Codespaces</title></head>
+<body style="margin:0"><canvas id="c" width="1200" height="630"></canvas>
+<script>
+const c=document.getElementById('c').getContext('2d');
+c.fillStyle='#0b1b2b';c.fillRect(0,0,1200,630);
+c.fillStyle='#1f8a70';c.fillRect(0,0,1200,90);
+c.fillStyle='#fff';c.font='bold 38px sans-serif';
+c.fillText('MLH Global Hack Week: Open Source Week',40,58);
+c.font='bold 44px sans-serif';c.fillText('Challenge: Code with Codespaces',40,160);
+c.font='26px sans-serif';
+const lines=[
+ 'GitHub user: Alkaid472   |   Codespace: shiny-robot-qpw94qx5j7w345wq.github.dev',
+ 'Repository: Alkaid472/introduction-to-repository-management (2-core, 8GB RAM, 32GB)',
+ '1. Created my first codespace from the repository Code button (main branch).',
+ '2. Trusted the folder, opened the terminal and inspected src/app.py.',
+ '3. Added a new GET /health endpoint, ran uvicorn and confirmed',
+ '   curl http://127.0.0.1:8000/health  ->  {"status": "ok"}',
+ '4. Committed e4e8046 on branch codespaces-health-check and pushed it from the codespace.',
+ '5. Opened Pull Request #2 from the codespace-pushed branch; customized layout/settings.',
+ 'Submitted for MLH Global Hack Week: Open Source Week (Dec 4-10, 2026).'
+];
+lines.forEach((t,i)=>c.fillText(t,40,225+i*44));
+</script></body></html>
