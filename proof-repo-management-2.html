@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MLH GHW Proof - Intro to Repository Management</title>
+<style>
+ body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:24px}
+ .card{max-width:860px;margin:auto;background:#161b22;border:1px solid #30363d;border-radius:14px;padding:26px}
+ h1{font-size:24px;margin:0 0 6px;color:#7ee787}
+ .sub{color:#8b949e;margin-bottom:16px;font-size:15px}
+ li{margin:7px 0;font-size:15px}
+ a{color:#4493f8;text-decoration:none}
+ .foot{color:#8b949e;font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>MLH Global Hack Week: Open Source Week</h1>
+<div class="sub">Challenge proof - Intro to Repository Management (BEGINNER / NO CODE) - GitHub: <b>Alkaid472</b></div>
+<ul>
+<li>Exercise repo created: github.com/Alkaid472/introduction-to-repository-management</li>
+<li>Branch ruleset "protect-main" (Active) - require a pull request, 1 required approval, targets main</li>
+<li>contributing.md - contribution guidelines for collaborators</li>
+<li>security.md - security policy, plus private vulnerability reporting enabled</li>
+<li>.github/CODEOWNERS - review responsibility assigned</li>
+<li>Dependency graph + Dependabot alerts enabled - security update process</li>
+<li>Secret scanning and push protection enabled</li>
+<li>Issue #1 open from the GitHub Skills lesson</li>
+</ul>
+<p class="foot">All items public and verifiable. Created 2026-12-07 for Major League Hacking Global Hack Week: Open Source Week (Dec 4-10, 2026).</p>
+</div>
+<script>
+(function(){
+  var c=document.createElement('canvas');c.width=1000;c.height=720;
+  var x=c.getContext('2d');
+  x.fillStyle='#0d1117';x.fillRect(0,0,1000,720);
+  x.fillStyle='#161b22';x.fillRect(40,40,920,640);
+  x.strokeStyle='#30363d';x.lineWidth=2;x.strokeRect(40,40,920,640);
+  x.fillStyle='#7ee787';x.font='bold 34px Helvetica, Arial, sans-serif';
+  x.fillText('MLH Global Hack Week: Open Source Week',72,110);
+  x.fillStyle='#8b949e';x.font='20px Helvetica, Arial, sans-serif';
+  x.fillText('Challenge proof - Intro to Repository Management (BEGINNER / NO CODE)',72,150);
+  x.fillText('GitHub account: Alkaid472',72,182);
+  x.fillStyle='#e6edf3';x.font='19px Helvetica, Arial, sans-serif';
+  var lines=[
+    '1. Exercise repository created from GitHub Skills template',
+    '     github.com/Alkaid472/introduction-to-repository-management',
+    '2. Branch ruleset protect-main (Active): require a pull request before',
+    '     merging, 1 required approval, applies to default branch main',
+    '3. contributing.md added - contribution guidelines for collaborators',
+    '4. security.md added - security policy; private vulnerability reporting on',
+    '5. .github/CODEOWNERS added - review responsibility assigned',
+    '6. Dependency graph + Dependabot alerts enabled - security update process',
+    '7. Secret scanning and push protection enabled',
+    '8. Issue #1 open from the GitHub Skills lesson'
+  ];
+  var y=232;
+  for(var i=0;i<lines.length;i++){x.fillText(lines[i],72,y);y+=36;}
+  x.fillStyle='#8b949e';x.font='16px Helvetica, Arial, sans-serif';
+  x.fillText('All items public and verifiable. Created 2026-12-07 for MLH Global Hack Week (Dec 4-10, 2026).',72,650);
+  var a=document.createElement('a');
+  a.download='ghw-proof-repo-management.png';
+  a.href=c.toDataURL('image/png');
+  document.body.appendChild(a);
+  a.click();
+})();
+</script>
+</body>
+</html>
