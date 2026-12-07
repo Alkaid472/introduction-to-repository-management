@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>MLH GHW Proof - Getting Started with Copilot</title></head>
+<body style="margin:0"><canvas id="c" width="1200" height="670"></canvas>
+<script>
+const cv=document.getElementById('c');const c=cv.getContext('2d');
+c.fillStyle='#101728';c.fillRect(0,0,1200,670);
+c.fillStyle='#6e40c9';c.fillRect(0,0,1200,90);
+c.fillStyle='#fff';c.font='bold 38px sans-serif';
+c.fillText('MLH Global Hack Week: Open Source Week',40,58);
+c.font='bold 42px sans-serif';c.fillText('Challenge: Getting Started with Copilot',40,158);
+c.font='25px sans-serif';
+const lines=[
+ 'GitHub user: Alkaid472 | Repository: Alkaid472/introduction-to-repository-management',
+ '1. Ran the Mergington High School activities app inside a preconfigured GitHub Codespace.',
+ '2. Used GitHub Copilot Chat (agent mode) to plan and write a new GET /health endpoint.',
+ '3. Copilot chat: https://github.com/copilot/c/0327212b-8ea1-4efe-93af-9de0b981e243',
+ '   Public share: https://github.com/copilot/share/001650ae-4244-84d2-b951-3a0164e46088',
+ '4. Copilot drafted the commit message for e4e8046 and the pull request summary.',
+ '5. Pull Request #2 with Copilot-assisted summary/review: .../pull/2',
+ '6. Verified the endpoint in the codespace terminal: curl /health returned status ok',
+ 'Submitted for MLH Global Hack Week: Open Source Week (Dec 4-10, 2026).'
+];
+lines.forEach((t,i)=>c.fillText(t,40,222+i*44));
+const a=document.createElement('a');
+a.href=cv.toDataURL('image/png');a.download='proof-copilot.png';document.body.appendChild(a);a.click();
+</script></body></html>
